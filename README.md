@@ -2,6 +2,12 @@
 
 This repository contains solutions to [Advent of Code](https://adventofcode.com/).
 
+### 2026 
+
+|Day|Solution Link|
+|----|------------|
+|Day 1|[link](2026/day1/main.go)|
+
 ### 2025 
 
 |Day|Solution Link|
