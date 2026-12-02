@@ -7,7 +7,7 @@ This repository contains solutions to [Advent of Code](https://adventofcode.com/
 |Day|Solution Link|
 |----|------------|
 |Day 1|[link](2026/day1/main.go)|
-
+|Day 2|[link](2026/day2/main.go)|
 ### 2025 
 
 |Day|Solution Link|
