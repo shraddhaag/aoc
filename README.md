@@ -11,7 +11,7 @@ This repository contains solutions to [Advent of Code](https://adventofcode.com/
 |Day 3|[link](2026/day3/main.go)|
 |Day 4|[link](2026/day4/main.go)|
 |Day 5|[link](2026/day5/main.go)|
-
+|Day 6|[link])(2026/day6/main.go)|
 ### 2025 
 
 |Day|Solution Link|
