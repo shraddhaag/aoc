@@ -13,7 +13,7 @@ This repository contains solutions to [Advent of Code](https://adventofcode.com/
 |Day 5|[link](2026/day5/main.go)|
 |Day 6|[link](2026/day6/main.go)|
 |Day 7|[link](2026/day7/main.go)|
-
+|Day 8|[link](2026/day8/main.go)|
 ### 2025 
 
 |Day|Solution Link|
